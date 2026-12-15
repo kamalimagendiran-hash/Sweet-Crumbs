@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf8f2">
+<title>Sweet Crumbs | Custom Cakes & Bakes in Chennai</title>
+<meta name="description" content="Explore custom cakes, cupcakes, cookies and festival hampers from Sweet Crumbs in Chennai. Browse the menu or request a custom cake.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="Sweet Crumbs">
+<meta property="og:title" content="Sweet Crumbs | Custom Cakes & Bakes in Chennai">
+<meta property="og:description" content="Explore custom cakes, cupcakes, cookies and festival hampers from Sweet Crumbs in Chennai. Browse the menu or request a custom cake.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sweet Crumbs | Custom Cakes & Bakes in Chennai">
+<meta name="twitter:description" content="Explore custom cakes, cupcakes, cookies and festival hampers from Sweet Crumbs in Chennai. Browse the menu or request a custom cake.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Sweet Crumbs",
+  "description": "Custom cakes, cupcakes, cookies and festival hampers baked to order.",
+  "areaServed": {
+    "@type": "City",
+    "name": "Chennai"
+  }
+}
+</script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fbf8f2;--card:#fff;--text:#3a2a26;--muted:#78666b;--pink:#b35770;--gold:#c4945f;--line:#efd9df}
+html{scroll-padding-top:calc(60px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1413;--card:#271c1a;--text:#f6ebe6;--muted:#bba7a0;--pink:#f06a9b;--gold:#f0b94a;--line:#3a2a27}}
+:root[data-theme="dark"]{--bg:#1c1413;--card:#271c1a;--text:#f6ebe6;--muted:#bba7a0;--pink:#f06a9b;--gold:#f0b94a;--line:#3a2a27}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:url("img/cream-contour.svg?v=4");background-size:620px 620px;background-repeat:repeat;color:var(--text);font-family:Poppins,Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55}
+h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font-weight:700;color:var(--pink);font-size:1.15rem}
+nav a{color:var(--text);text-decoration:none;margin-right:14px;font-size:.88rem}
+@media(max-width:640px){nav{display:none}}
+.cartbtn{display:inline-flex;align-items:center;gap:8px;background:var(--pink);color:#fff;border:0;border-radius:99px;padding:6px 14px 6px 6px;font:inherit;font-weight:600;cursor:pointer}
+.cart-icon{width:34px;height:34px;object-fit:cover;border-radius:50%;border:2px solid rgba(255,255,255,.8)}
+.offer{background:var(--pink);color:#fff;text-align:center;padding:10px 14px;font-weight:600;font-size:.92rem}
+.hero{padding:40px 0 20px;display:grid;gap:22px;align-items:center}
+@media(min-width:720px){.hero{grid-template-columns:1.2fr 1fr}}
+h1{font-size:clamp(1.9rem,5vw,2.9rem);line-height:1.15;margin:0 0 12px}
+h1 span{color:var(--pink)}
+.sub{color:var(--muted);margin:0 0 20px;max-width:46ch}
+.btn{display:inline-block;background:var(--pink);color:#fff;border:0;border-radius:12px;padding:12px 22px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;margin-right:8px}
+.btn.alt{background:transparent;color:var(--pink);border:2px solid var(--pink)}
+.heroimg{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:10px;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
+.heroimg img{width:100%;height:clamp(240px,36vw,360px);display:block;object-fit:cover;border-radius:20px;transition:transform .4s ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.heroimg:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(58,42,38,.18)}.heroimg:hover img{transform:scale(1.05) rotate(-1deg)}}
+section{padding:28px 0}
+h2{font-size:1.5rem;margin:0 0 14px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.product-image,.offer-image{display:block;width:100%;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.product-image{height:170px}
+.offer-image{height:140px}
+.emoji{font-size:3rem}
+.card h3{margin:6px 0 4px;font-size:1.05rem}
+.card p{margin:0 0 8px;color:var(--muted);font-size:.9rem}
+.tag{font-size:.75rem;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:2px 10px;color:var(--pink);font-weight:600}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:10px;gap:8px}
+.price{font-weight:700}
+.add{background:var(--pink);color:#fff;border:0;border-radius:10px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.filters button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:99px;padding:6px 14px;font:inherit;cursor:pointer}
+.filters button.on{background:var(--pink);color:#fff;border-color:var(--pink)}
+.offers .card{border:1px solid var(--line);box-shadow:0 6px 18px rgba(58,42,38,.06)}
+.offers .grid{grid-auto-flow:column;grid-auto-columns:minmax(260px,31%);grid-template-columns:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:2px 2px 14px;scrollbar-width:thin;scrollbar-color:var(--pink) var(--line)}
+.offers .grid:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+.offers .card{scroll-snap-align:start}
+@media(max-width:640px){.offers .grid{grid-auto-columns:84%}}
+.faq-list{display:grid;gap:10px;max-width:760px}
+.faq-list details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.faq-list summary{font-weight:600;cursor:pointer}
+.faq-list p{margin:8px 0 0;color:var(--muted)}
+.gal{display:grid;gap:12px;overflow:hidden}
+.gal-row{overflow:hidden}
+.gal-track{display:flex;width:max-content;will-change:transform;animation:gallery-left 36s linear infinite}
+.gal-track-right{animation-name:gallery-right;animation-duration:40s}
+.gal-group{display:flex;flex:none;gap:10px;padding-right:10px}
+.gal-item{appearance:none;display:block;position:relative;flex:0 0 clamp(120px,16vw,170px);aspect-ratio:1;padding:0;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line);color:inherit;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.gal-item img{width:100%;height:100%;object-fit:cover;display:block}
+.gal-item:hover{transform:scale(.98)}
+.gal-item[aria-pressed="true"]{transform:scale(.94);border-color:var(--pink);box-shadow:0 0 0 3px rgba(179,87,112,.25),0 10px 24px rgba(58,42,38,.16)}
+.gal-item:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.gal:hover .gal-track,.gal:focus-within .gal-track{animation-play-state:paused}
+@keyframes gallery-left{to{transform:translateX(-50%)}}
+@keyframes gallery-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){.gal-track{animation:none;transform:none}.gal-item{transition:none}}
+form{display:grid;gap:10px;max-width:560px}
+label{font-size:.85rem;font-weight:600}
+input,select,textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font:inherit}
+.two{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+footer{border-top:1px solid var(--line);padding:24px 0 90px;color:var(--muted);font-size:.88rem}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25d366;color:#fff;border-radius:99px;padding:12px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:6}
+#drawer{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:10;justify-content:flex-end}
+#drawer.open{display:flex}
+.panel{background:var(--bg);width:min(420px,100%);height:100%;overflow-y:auto;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0px))}
+.panel h2{display:flex;justify-content:space-between}
+.x{background:none;border:0;font-size:1.6rem;color:var(--text);cursor:pointer}
+.gpay-btn{display:block;width:100%;margin-top:8px;text-align:center;background:#287a55}
+.gpay-btn:disabled{opacity:.55;cursor:not-allowed}
+.payment-note{margin-top:10px}
+.gpay-qr-panel{margin-top:12px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-align:center}
+.gpay-qr-panel[hidden]{display:none}
+.gpay-qr{display:grid;place-items:center;width:min(240px,100%);margin:10px auto;padding:10px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.gpay-qr svg{display:block;width:100%;height:auto}
+.gpay-qr-panel code{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+.item{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);gap:8px}
+.qty button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+.qty span{display:inline-block;min-width:24px;text-align:center}
+.total{display:flex;justify-content:space-between;font-weight:700;margin:14px 0 6px}
+.note{font-size:.8rem;color:var(--muted)}
+.share-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}
+.share-links a,.share-button{border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--text);padding:7px 12px;font:inherit;font-size:.82rem;text-decoration:none;cursor:pointer}
+.share-links a:hover,.share-button:hover{border-color:var(--pink);color:var(--pink)}
+.share-note{min-height:1.2em}
+</style>
+</head>
+<body>
+<div class="offer" id="offerbar"></div>
+<header><div class="wrap">
+  <div class="logo">🎂 Sweet Crumbs</div>
+  <nav><a href="#menu">Cakes</a><a href="#custom">Custom order</a><a href="#offers">Offers</a><a href="#gallery">Gallery</a><a href="#faq">FAQs</a></nav>
+  <button class="cartbtn" id="open" aria-label="Open shopping cart, 0 items"><img class="cart-icon" src="img/bear-face-cake.png" alt=""> (<span id="cnt" aria-live="polite">0</span>)</button>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+  <div>
+    <h1>Freshly baked, <span>made with love</span> at home.</h1>
+    <p class="sub">Custom cakes, cupcakes and festival hampers baked to order in Chennai. Choose a cake or design your own, then order on WhatsApp.</p>
+    <a class="btn" href="#menu">See cakes</a><a class="btn alt" href="#custom">Custom cake</a>
+  </div>
+  <div class="heroimg"><img src="img/piece cake.jpg" alt="Freshly baked cake slice" fetchpriority="high" decoding="async"></div>
+</div>
+
+<section id="menu">
+  <h2>Our cakes and bakes</h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Prices are for the size shown. Egg and eggless options available, mention it in your order.</p>
+</section>
+
+<section id="custom">
+  <h2>Design your custom cake</h2>
+  <div class="card">
+  <form id="cform">
+    <div class="two">
+      <div><label for="cn">Your name</label><input id="cn" name="name" autocomplete="name" required></div>
+      <div><label for="cp">Phone</label><input id="cp" name="phone" type="tel" autocomplete="tel" required></div>
+    </div>
+    <div class="two">
+      <div><label for="cf">Flavour</label><select id="cf" name="flavour"><option>Chocolate truffle</option><option>Vanilla</option><option>Red velvet</option><option>Butterscotch</option><option>Black forest</option><option>Pineapple</option></select></div>
+      <div><label for="cw">Weight</label><select id="cw" name="weight"><option>500 g</option><option>1 kg</option><option>1.5 kg</option><option>2 kg</option><option>3 kg</option></select></div>
+    </div>
+    <div class="two">
+      <div><label for="ce">Egg / Eggless</label><select id="ce" name="egg-option"><option>Eggless</option><option>With egg</option></select></div>
+      <div><label for="cs">Shape</label><select id="cs" name="shape"><option>Round</option><option>Heart</option><option>Square</option><option>Number / letter</option></select></div>
+    </div>
+    <div class="two">
+      <div><label for="cd">Delivery date</label><input id="cd" name="delivery-date" type="date" required></div>
+      <div><label for="cb">Budget (₹)</label><input id="cb" name="budget" type="number" min="0" placeholder="Optional"></div>
+    </div>
+    <div><label for="cm">Message on cake</label><input id="cm" name="cake-message" placeholder="Happy Birthday Priya!"></div>
+    <div><label for="ct">Theme / design ideas</label><textarea id="ct" name="design-ideas" rows="3" placeholder="Describe the design. You can send a reference photo on WhatsApp."></textarea></div>
+    <div><label for="ca">Delivery area</label><input id="ca" name="delivery-area" placeholder="Area in Chennai"></div>
+    <button type="submit" class="btn">Send custom order on WhatsApp</button>
+    <p class="note">Order at least 2 days before the date. We confirm the price on WhatsApp.</p>
+  </form>
+  </div>
+</section>
+
+<section id="offers" class="offers">
+  <h2>Festival offers</h2>
+  <div class="grid" id="offergrid" role="region" aria-label="Festival offers; scroll horizontally" tabindex="0"></div>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+  <div class="faq-list">
+    <details><summary>Can I request an eggless cake?</summary><p>Yes. Egg and eggless options are available. Mention your preference when sending the order.</p></details>
+    <details><summary>How early should I order a custom cake?</summary><p>Please place custom cake orders at least two days before the delivery date. The final price is confirmed on WhatsApp.</p></details>
+    <details><summary>How do I place an order?</summary><p>Choose items from the menu or use the custom cake form. The order details open as a WhatsApp message for confirmation.</p></details>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gal">
+    <div class="gal-row"><div class="gal-track"><div class="gal-group">
+      <button class="gal-item" type="button" data-gallery-id="bear" aria-label="Cute bear-face cake" aria-pressed="false"><img src="img/bear-face-cake.png" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="truffle" aria-label="Chocolate truffle cake" aria-pressed="false"><img src="img/Chocolate Truffle Cake.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="choco" aria-label="Chocolate celebration cake" aria-pressed="false"><img src="img/choco cake.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="red-velvet" aria-label="Red velvet cake" aria-pressed="false"><img src="img/red velvet.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="pineapple" aria-label="Pineapple cake" aria-pressed="false"><img src="img/pineapple juice cake.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="cake-slice" aria-label="Cake slice" aria-pressed="false"><img src="img/piece cake.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="cupcakes" aria-label="Box of cupcakes" aria-pressed="false"><img src="img/Cupcake Box (6).jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="cookies" aria-label="Chocolate chip cookies" aria-pressed="false"><img src="img/Choco Chip Cookies.jpg" alt="" loading="lazy" decoding="async"></button>
+    </div></div></div>
+    <div class="gal-row"><div class="gal-track gal-track-right"><div class="gal-group">
+      <button class="gal-item" type="button" data-gallery-id="hamper" aria-label="Festival gift hamper" aria-pressed="false"><img src="img/Festival Gift Hamper.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="birthday-combo" aria-label="Birthday cake and cupcake combo" aria-pressed="false"><img src="img/Birthday Combo Save ₹200.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="christmas" aria-label="Christmas plum cake" aria-pressed="false"><img src="img/Christmas Plum Cake Pre-book.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="diwali" aria-label="Diwali gift hamper" aria-pressed="false"><img src="img/Diwali Hamper 15% OFF.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="mothers-day" aria-label="Mother's Day cake" aria-pressed="false"><img src="img/mothers day.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="new-year" aria-label="New Year cake" aria-pressed="false"><img src="img/new year special.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="gal-item" type="button" data-gallery-id="new-year-2027" aria-label="New Year Special 2027 cake" aria-pressed="false"><img src="img/New Year Special 2027.png" alt="" loading="lazy" decoding="async"></button>
+    </div></div></div>
+  </div>
+  <p class="note">A look at our cakes, bakes and gift boxes. Follow us on Instagram @yourhandle for more.</p>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  <p><b>Contact:</b> WhatsApp +91 74183 25842 · Instagram @yourhandle · Chennai</p>
+  <p><b>FSSAI License No:</b> XXXXXXXXXXXXXX</p>
+  <div class="share-links" aria-label="Share Sweet Crumbs">
+    <span><b>Share:</b></span>
+    <a id="share-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <a id="share-facebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
+    <a id="share-pinterest" href="#" target="_blank" rel="noopener noreferrer">Pinterest</a>
+    <a id="share-linkedin" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a id="share-x" href="#" target="_blank" rel="noopener noreferrer">X</a>
+    <button class="share-button" id="share-native" type="button" hidden>More sharing options</button>
+  </div>
+  <p class="note share-note" id="share-note" aria-live="polite"></p>
+  <p>© Sweet Crumbs · Privacy · Terms</p>
+</div></footer>
+
+<a class="wa" id="wafloat" href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+
+<div id="drawer" aria-hidden="true"><div class="panel" role="dialog" aria-modal="true" aria-labelledby="carttitle" tabindex="-1">
+  <h2 id="carttitle">Your cart <button class="x" id="close" aria-label="Close cart">×</button></h2>
+  <div id="items"></div>
+  <div class="total"><span>Total</span><span id="total">₹0</span></div>
+  <div class="note" id="minnote"></div>
+  <input id="name" aria-label="Your name" autocomplete="name" placeholder="Your name" style="margin-top:8px">
+  <input id="date" aria-label="Delivery date" type="date" style="margin-top:8px">
+  <textarea id="addr" aria-label="Delivery address" rows="2" placeholder="Delivery address (Chennai)" style="margin-top:8px"></textarea>
+  <button class="btn" style="width:100%;margin-top:8px" id="send">Send order on WhatsApp</button>
+  <button class="btn gpay-btn" id="gpay" type="button" disabled>Pay with Google Pay / UPI</button>
+  <p class="note payment-note">UPI ID: <b>kamalimagendiran@okicici</b><br>Send your order on WhatsApp and wait for confirmation before paying. Payment is not automatically verified on this website.</p>
+  <p class="note payment-note" id="payment-status" aria-live="polite"></p>
+  <div class="gpay-qr-panel" id="gpay-qr-panel" hidden>
+    <strong>Scan to pay with Google Pay / UPI</strong>
+    <div class="gpay-qr" id="gpay-qr"></div>
+    <p class="note">Amount: <b id="gpay-qr-amount"></b> · UPI ID: <code>kamalimagendiran@okicici</code></p>
+    <p class="note">Confirm the payee and amount in your UPI app before approving payment.</p>
+  </div>
+</div></div>
+
+<script src="upi-qr.js"></script>
+<script>
+// ===== EDIT THESE =====
+var WA = "917418325842";
+var GPAY_UPI = "kamalimagendiran@okicici";
+var MIN_ORDER = 400;
+var OFFER_BAR = "🎉 New Year Special: Free delivery on orders above ₹1000!";
+var PRODUCTS = [
+  {id:1,c:"Cakes",image:"img/Chocolate Truffle Cake.jpg",n:"Chocolate Truffle Cake",d:"Rich dark chocolate ganache.",w:"500 g",p:550},
+  {id:2,c:"Cakes",image:"img/red velvet.jpg",n:"Red Velvet Cake",d:"Cream cheese frosting.",w:"500 g",p:650},
+  {id:3,c:"Cakes",image:"img/pineapple juice cake.jpg",n:"Pineapple Cake",d:"Fresh cream and pineapple.",w:"500 g",p:480},
+  {id:4,c:"Cupcakes",image:"img/Cupcake Box (6).jpg",n:"Cupcake Box (6)",d:"Assorted flavours.",w:"Box of 6",p:360},
+  {id:5,c:"Cookies",image:"img/Choco Chip Cookies.jpg",n:"Choco Chip Cookies",d:"Crunchy outside, soft inside.",w:"250 g",p:280},
+  {id:6,c:"Hampers",image:"img/Festival Gift Hamper.jpg",n:"Festival Gift Hamper",d:"Cake slice, cookies, brownies.",w:"1 hamper",p:899}
+];
+var OFFERS = [
+  {image:"img/New Year Special 2027.png",t:"New Year Special 2027",d:"Celebrate the new year with a festive cake. Pre-book your celebration cake.",tag:"Pre-book now"},
+  {image:"img/mothers day.jpg",t:"Mother's Day Cake",d:"Celebrate Mom with a heartfelt cake. Pre-order for Mother's Day.",tag:"Made with love"},
+  {image:"img/Diwali Hamper 15% OFF.jpg",t:"Diwali Hamper",d:"Gift hamper at a special price. Order before the festival rush.",tag:"15% OFF"},
+  {image:"img/Christmas Plum Cake Pre-book.jpg",t:"Christmas Plum Cake",d:"Pre-book plum cakes, delivered fresh.",tag:"Pre-book"},
+  {image:"img/Birthday Combo Save ₹200.jpg",t:"Birthday Combo",d:"1 kg cake + 6 cupcakes combo.",tag:"Save ₹200"}
+];
+// ======================
+var cart={}, cat="All";
+var $=function(i){return document.getElementById(i)};
+function inr(n){return "₹"+n}
+$("offerbar").textContent=OFFER_BAR;
+$("offergrid").innerHTML=OFFERS.map(function(o){return '<div class="card"><img class="offer-image" src="'+o.image+'" alt="'+o.t+'" loading="lazy" decoding="async"><h3>'+o.t+' <span class="tag">'+o.tag+'</span></h3><p>'+o.d+'</p></div>'}).join("");
+function renderFilters(){
+  var cats=["All"].concat(PRODUCTS.map(function(p){return p.c}).filter(function(v,i,a){return a.indexOf(v)===i}));
+  $("filters").innerHTML=cats.map(function(c){return '<button data-c="'+c+'" class="'+(c===cat?"on":"")+'">'+c+'</button>'}).join("");
+}
+function renderProducts(){
+  $("grid").innerHTML=PRODUCTS.filter(function(p){return cat==="All"||p.c===cat}).map(function(p){
+    return '<div class="card"><img class="product-image" src="'+p.image+'" alt="'+p.n+'" loading="lazy" decoding="async"><h3>'+p.n+'</h3><p>'+p.d+'</p><span class="tag">'+p.w+'</span><div class="row"><span class="price">'+inr(p.p)+'</span><button class="add" data-id="'+p.id+'">Add to cart</button></div></div>';
+  }).join("");
+}
+$("filters").addEventListener("click",function(e){var c=e.target.getAttribute("data-c"); if(c){cat=c;renderFilters();renderProducts()}});
+function total(){return PRODUCTS.reduce(function(s,p){return s+(cart[p.id]||0)*p.p},0)}
+function count(){return Object.keys(cart).reduce(function(s,k){return s+cart[k]},0)}
+function renderCart(){
+  $("cnt").textContent=count();
+  var h=PRODUCTS.filter(function(p){return cart[p.id]}).map(function(p){
+    return '<div class="item"><div>'+p.n+'<br><span class="note">'+inr(p.p)+' each</span></div><div class="qty"><button data-m="'+p.id+'" aria-label="Remove one '+p.n+' from cart">−</button><span>'+cart[p.id]+'</span><button data-p="'+p.id+'" aria-label="Add one '+p.n+' to cart">+</button></div></div>';
+  }).join("");
+  $("items").innerHTML=h||'<p class="note">Your cart is empty.</p>';
+  $("total").textContent=inr(total());
+  $("minnote").textContent="Minimum order "+inr(MIN_ORDER)+". Delivery charge confirmed on WhatsApp.";
+  $("open").setAttribute("aria-label","Open shopping cart, "+count()+" items");
+  updateGPayLink();
+}
+function updateGPayLink(){
+  var amount=total(),available=count()>0&&amount>=MIN_ORDER;
+  var button=$("gpay");
+  button.textContent=available?"Pay "+inr(amount)+" with Google Pay / UPI":"Google Pay / UPI · minimum "+inr(MIN_ORDER);
+  button.disabled=!available;
+  $("payment-status").textContent="";
+  $("gpay-qr-panel").hidden=true;
+  $("gpay-qr").textContent="";
+  if(!available){button.removeAttribute("data-payment-uri");return}
+  var params=new URLSearchParams({
+    pa:GPAY_UPI,
+    pn:"Sweet Crumbs",
+    am:amount.toFixed(2),
+    cu:"INR",
+    tn:"Sweet Crumbs order"
+  });
+  button.setAttribute("data-payment-uri","upi://pay?"+params.toString());
+}
+function change(id,d){cart[id]=(cart[id]||0)+d; if(cart[id]<=0)delete cart[id]; renderCart()}
+$("grid").addEventListener("click",function(e){var id=e.target.getAttribute("data-id"); if(id){change(+id,1);setDrawer(true)}});
+$("items").addEventListener("click",function(e){var p=e.target.getAttribute("data-p"),m=e.target.getAttribute("data-m"); if(p)change(+p,1); if(m)change(+m,-1)});
+function setDrawer(open){
+  $("drawer").classList.toggle("open",open);
+  $("drawer").setAttribute("aria-hidden",String(!open));
+  if(open)$("close").focus(); else $("open").focus();
+}
+$("open").onclick=function(){setDrawer(true)};
+$("close").onclick=function(){setDrawer(false)};
+$("drawer").addEventListener("click",function(e){if(e.target===$("drawer"))setDrawer(false)});
+document.addEventListener("keydown",function(e){
+  if(!$("drawer").classList.contains("open"))return;
+  if(e.key==="Escape"){setDrawer(false);return}
+  if(e.key!=="Tab")return;
+  var focusable=$("drawer").querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),textarea:not([disabled]),select:not([disabled])');
+  var first=focusable[0],last=focusable[focusable.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+});
+function wa(msg){window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank")}
+$("send").onclick=function(){
+  if(!count()){alert("Please add items to your cart first.");return}
+  if(total()<MIN_ORDER){alert("Minimum order is "+inr(MIN_ORDER)+".");return}
+  var n=$("name").value.trim(),a=$("addr").value.trim();
+  if(!n||!a){alert("Please enter your name and address.");return}
+  var lines=PRODUCTS.filter(function(p){return cart[p.id]}).map(function(p){return "• "+p.n+" ("+p.w+") x "+cart[p.id]+" = "+inr(p.p*cart[p.id])});
+  wa("Hi! I'd like to order:\n"+lines.join("\n")+"\n\nTotal: "+inr(total())+"\nPayment: Google Pay / UPI (full order total, after confirmation)\nDelivery date: "+($("date").value||"Not selected")+"\nName: "+n+"\nAddress: "+a);
+};
+$("gpay").addEventListener("click",function(){
+  if(this.disabled)return;
+  var paymentUri=this.getAttribute("data-payment-uri");
+  if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){
+    $("payment-status").textContent="Opening your UPI app. If it doesn't open, use UPI ID kamalimagendiran@okicici to pay "+inr(total())+".";
+    window.location.href=paymentUri;
+    return;
+  }
+  $("gpay-qr").innerHTML=makeUpiQrSvg(paymentUri);
+  $("gpay-qr-amount").textContent=inr(total());
+  $("gpay-qr-panel").hidden=false;
+  $("payment-status").textContent="Scan this QR with Google Pay or another UPI app. Confirm the order on WhatsApp first.";
+});
+$("cform").addEventListener("submit",function(e){
+  e.preventDefault();
+  var v=function(i){return $(i).value.trim()};
+  wa("Hi! I'd like a custom cake:\n• Flavour: "+v("cf")+"\n• Weight: "+v("cw")+"\n• "+v("ce")+"\n• Shape: "+v("cs")+"\n• Date: "+v("cd")+"\n• Budget: "+(v("cb")?inr(v("cb")):"Flexible")+"\n• Message on cake: "+(v("cm")||"None")+"\n• Theme: "+(v("ct")||"None")+"\n• Area: "+(v("ca")||"-")+"\n\nName: "+v("cn")+"\nPhone: "+v("cp"));
+});
+$("wafloat").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Hi! I want to know more about your cakes.");
+function configureShareLinks(){
+  if(location.protocol!=="http:"&&location.protocol!=="https:"){
+    document.querySelectorAll(".share-links a").forEach(function(link){link.hidden=true});
+    $("share-note").textContent="Social sharing links will be available when the site is hosted on its public domain.";
+    return;
+  }
+  var url=location.href.split("#")[0],title=document.title;
+  var description="Explore custom cakes, cupcakes, cookies and festival hampers from Sweet Crumbs in Chennai.";
+  var image=new URL("img/New Year Special 2027.png",url).href;
+  $("share-whatsapp").href="https://wa.me/?text="+encodeURIComponent(title+" "+url);
+  $("share-facebook").href="https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(url);
+  $("share-pinterest").href="https://www.pinterest.com/pin/create/button/?url="+encodeURIComponent(url)+"&media="+encodeURIComponent(image)+"&description="+encodeURIComponent(description);
+  $("share-linkedin").href="https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent(url);
+  $("share-x").href="https://twitter.com/intent/tweet?url="+encodeURIComponent(url)+"&text="+encodeURIComponent(title);
+  $("share-native").hidden=typeof navigator.share!=="function";
+}
+$("share-native").onclick=function(){
+  navigator.share({title:document.title,text:"Explore Sweet Crumbs cakes and bakes.",url:location.href}).catch(function(error){
+    if(error.name!=="AbortError")alert("Unable to open the share menu. Please try another share button.");
+  });
+};
+document.querySelectorAll(".gal-track").forEach(function(track){
+  var clone=track.querySelector(".gal-group").cloneNode(true);
+  clone.setAttribute("aria-hidden","true");
+  clone.querySelectorAll(".gal-item").forEach(function(item){item.setAttribute("tabindex","-1")});
+  track.appendChild(clone);
+});
+document.querySelector(".gal").addEventListener("click",function(e){
+  var button=e.target.closest(".gal-item");
+  if(!button)return;
+  var id=button.getAttribute("data-gallery-id");
+  var active=button.getAttribute("aria-pressed")==="true";
+  document.querySelectorAll(".gal-item").forEach(function(item){
+    item.setAttribute("aria-pressed",String(!active&&item.getAttribute("data-gallery-id")===id));
+  });
+});
+configureShareLinks();
+renderFilters();renderProducts();renderCart();
+</script>
+</body>
+</html>
